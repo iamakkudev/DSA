@@ -5,7 +5,7 @@
 // A B C D E D C B A
 
 public class Pattern_9{
-    static void incNumPattern(int N){
+    static void letterTranglePattern(int N){
         int space = 2*(N-1);
 
         for (int i = 0; i < N; i++) {
@@ -27,6 +27,6 @@ public class Pattern_9{
         }
     }
     public static void main(String[] args){
-        incNumPattern(5);
+        letterTranglePattern(5);
     }
 }

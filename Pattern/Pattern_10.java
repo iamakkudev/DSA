@@ -5,10 +5,10 @@
 // A B C D E
 
 public class Pattern_10{
-    static void incNumPattern(int N){
+    static void backIncLetterPattern(int N){
 
         for (int i = 0; i < N; i++) {
-            char letter = (char)('E' - i);
+            char letter = (char)('A' + N - i -1);
             for (int j = 0 ; j <= i; j++) {
 
                 System.out.print((char)(letter + j)+" ");
@@ -18,6 +18,6 @@ public class Pattern_10{
         }
     }
     public static void main(String[] args){
-        incNumPattern(5);
+        backIncLetterPattern(5);
     }
 }

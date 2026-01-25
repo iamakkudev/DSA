@@ -5,7 +5,7 @@
 // A B C D E
 
 public class Pattern_8{
-    static void incNumPattern(int N){
+    static void incLetterPattern(int N){
 
 
         for (int i = 0; i < N; i++) {
@@ -20,6 +20,6 @@ public class Pattern_8{
         }
     }
     public static void main(String[] args){
-        incNumPattern(5);
+        incLetterPattern(5);
     }
 }
