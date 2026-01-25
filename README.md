@@ -1,6 +1,6 @@
 # DSA
 >This repository contains my solutions to Data Structures and Algorithms (DSA) problems.
->Problems are organized by data structure, and each file is named after the problem it solves.
+>Problems are organized by data structure and topic (such as Arrays, Linked Lists, Stacks, Queues, Trees, and Graphs) as Folder. Each file is named after the problem it solves.
 
 ## 📁 Pattern
 1.
